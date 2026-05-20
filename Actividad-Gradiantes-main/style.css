@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:40px;
+    background:#2f3136;
+    color:white;
+}
+
+header{
+    padding:30px;
+    border-radius:20px;
+    margin-bottom:30px;
+    background:#36393F;
+    text-align:center;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+header p{
+    line-height:1.6;
+    opacity:.8;
+}
+
+main{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+.section{
+    height:480px;
+    background:#3a3a3a;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.section:first-child{
+    border-top-left-radius:20px;
+    border-top-right-radius:20px;
+}
+
+.section:last-child{
+    border-bottom-left-radius:20px;
+    border-bottom-right-radius:20px;
+}
+.section1 {
+    background: linear-gradient(135deg, #b701ea, #c404c0)
+    
+}
+ 
+ .section2 {
+    background: linear-gradient(167deg, #3a3a3a, #b701ea);
+
+ }
+ 
+ .section3 {
+    background: conic-gradient(from 180deg, #a52ea9, #d40175, #a509de, #08c0c0, #a50690, #5a0571);
+
+ }
+
+ 
+ .section4 {
+    background: radial-gradient(circle at center, #000000, #7220d6);
+
+
+ }
+
+ .section5  {
+background-color: rgb(74, 21, 134);
+background-image: url(https://graphicorpdd.com/wp-content/uploads/2026/01/JH-COLUMPIO-GAFAS-@4x.png);
+background-repeat: repeat;
+background-size: 80px 80px;
+ }
+ 
+ .section6  {
+  background: repeating-linear-gradient(
+        45deg,
+        #b70ce2 0px,
+        #00ffb3 40px,
+        #7324d3 40px,
+        #a70d0d 80px
+      )
+
+    
+
+ }
